@@ -62,4 +62,4 @@ This is a one-shot learning tool, not a production monitoring agent. It does not
 - [ ] Add a new metric, such as system load average, and write its unit test.
 - [ ] Document findings and commit the improvements.
 
-This is an independent, AI-assisted starter project for hands-on Linux and Python practice. No private coursework or proprietary training material is included.
+A learning project for practicing Linux monitoring and Python automation. No private coursework or proprietary training material is included.
